@@ -16,7 +16,23 @@ const focusAreas = [
   "Software Architecture",
 ];
 
-const projects = [
+const projects = [  {
+    name: "QueueLab",
+    category: "PERSONAL PROJECT / OPERATIONS RESEARCH",
+    description:
+      "An interactive queue simulation and staffing optimization platform combining discrete-event simulation, M/M/c mathematical models, performance visualization and CSV reporting.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Recharts",
+      "Queueing Theory",
+      "Algorithm Design",
+    ],
+    link: "https://github.com/ahmed-kasabreh/queuelab",
+    liveDemo: "https://queuelab-six.vercel.app/",
+    status: "Live in Production",
+  },
   {
     name: "ProofTwin",
     category: "UNIVERSITY CAPSTONE / TEAM PROJECT",
@@ -268,7 +284,16 @@ export default function Home() {
                   <p className="text-sm text-slate-400">
                     {project.status}
                   </p>
-
+{project.liveDemo && (
+  <a
+    href={project.liveDemo}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="mr-4 mt-3 inline-block font-semibold text-teal-300 hover:underline"
+  >
+    Live Demo →
+  </a>
+)}
                   {project.link ? (
                     <a
                       href={project.link}
