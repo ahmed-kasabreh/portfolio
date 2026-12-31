@@ -1,36 +1,151 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Ahmed Kasabreh | Software Engineering Portfolio
 
-First, run the development server:
+[![Portfolio CI](https://github.com/ahmed-kasabreh/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/ahmed-kasabreh/portfolio/actions/workflows/ci.yml)
+
+A personal software engineering portfolio showcasing academic
+projects, practical applications and technical development.
+
+## Live Website
+
+https://ahmed-kasabreh.vercel.app
+
+## Overview
+
+I am a final-year Software Engineering student at Al Ain
+University, based in Abu Dhabi, United Arab Emirates.
+
+This repository serves as a central platform for my software
+engineering projects, technical documentation and professional CV.
+
+## Screenshot
+
+![Portfolio homepage](docs/portfolio.png)
+
+## Features
+
+- Responsive desktop and mobile layouts
+- Personal branding and professional navigation
+- Academic and personal project showcases
+- Printable single-page CV
+- Open Graph social media previews
+- Vercel Web Analytics integration
+- Automated browser testing
+- GitHub Actions continuous integration configuration
+
+## Technology Stack
+
+| Technology | Purpose |
+| --- | --- |
+| Next.js | Web application framework |
+| React | User interface components |
+| TypeScript | Type-safe development |
+| Tailwind CSS | Responsive styling |
+| Node.js | JavaScript runtime |
+| Playwright | Automated browser testing |
+| ESLint | Static code analysis |
+| GitHub Actions | Continuous integration |
+| Vercel | Hosting and deployment |
+
+## Automated Testing
+
+The local production build passed all eight Playwright tests
+on December 31, 2026.
+
+| Test | Local Result |
+| --- | --- |
+| Homepage loading | Passed |
+| Navigation links | Passed |
+| CV integration | Passed |
+| Project cards | Passed |
+| Mobile responsiveness | Passed |
+| Social media metadata and image | Passed |
+| Contact and GitHub links | Passed |
+| Uncaught JavaScript error check | Passed |
+
+### Verified Local Results
+
+- Automated tests: 8 out of 8 passed
+- Test suite pass rate: 100%
+- Test execution time: 4.8 seconds
+- Mobile viewport widths: 320, 363, 390 and 430 pixels
+- Production build: Successful
+
+These results represent the recorded local test run.
+Execution times may vary across environments.
+
+## Run Locally
+
+Requirements:
+
+- Node.js
+- npm
+- Git
 
 ```bash
+git clone https://github.com/ahmed-kasabreh/portfolio.git
+cd portfolio
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Run Automated Tests
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npx playwright install chromium
+npm run build
+npx playwright test
+```
 
-## Learn More
+## Code Quality Checks
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npx eslint .
+npx tsc --noEmit
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Continuous Integration
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The GitHub Actions workflow is configured to run:
 
-## Deploy on Vercel
+1. Dependency installation
+2. ESLint analysis
+3. Production build
+4. TypeScript verification
+5. Playwright browser tests
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The workflow badge displays the actual GitHub Actions status.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Roadmap
+
+- [x] Development environment and initial deployment
+- [x] Professional portfolio interface
+- [x] Printable CV integration
+- [x] Local automated browser testing
+- [ ] Cloud CI verification
+- [ ] Updated production deployment
+- [ ] QueueLab - Simulation and Optimization Engine
+- [ ] ExpiryGuard - Full-Stack Application
+- [ ] CodeLens AI - Code Review Assistant
+- [ ] UAE Insights - Data Analytics Dashboard
+- [ ] API Sentinel - Developer Testing Tool
+
+## Development Notes
+
+This portfolio is being developed with AI-assisted engineering
+guidance, local testing and iterative verification.
+
+The CV is a working draft. Planned projects are not represented
+as completed applications.
+
+## Author
+
+Ahmed Adnan Al Kasabreh
+
+- University: Al Ain University
+- Major: Software Engineering
+- Location: Abu Dhabi, UAE
+- GitHub: https://github.com/ahmed-kasabreh
+- Email: ahmedkasabreh20@gmail.com

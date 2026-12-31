@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Ahmed Adnan Al Kasabreh - CV</title>
+  <meta name="robots" content="noindex">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #e9edf2;
+      color: #172033;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11pt;
+      line-height: 1.5;
+    }
+
+    .resume {
+      width: 100%;
+      max-width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 15mm;
+      background: white;
+      box-shadow: 0 4px 24px #00000012;
+    }
+
+    header {
+      text-align: center;
+      padding-bottom: 16px;
+      border-bottom: 2px solid #172033;
+    }
+
+    h1 {
+      font-size: 23pt;
+      line-height: 1.2;
+      margin: 0 0 6px;
+    }
+
+    .subtitle {
+      font-size: 12pt;
+      margin: 0 0 10px;
+      color: #475569;
+    }
+
+    .contact {
+      font-size: 9.5pt;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: #172033;
+      text-decoration: underline;
+    }
+
+    section {
+      margin-top: 20px;
+      break-inside: avoid;
+    }
+
+    h2 {
+      font-size: 11pt;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #94a3b8;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 11pt;
+      margin: 12px 0 3px;
+    }
+
+    p {
+      margin: 5px 0;
+    }
+
+    ul {
+      padding-left: 19px;
+      margin: 5px 0 12px;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    .muted {
+      color: #475569;
+      font-size: 10pt;
+    }
+
+    .print-button {
+      display: block;
+      margin: 0 auto 20px;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      background: #172033;
+      color: white;
+      font-size: 11pt;
+      cursor: pointer;
+    }
+
+    .draft {
+      text-align: center;
+      color: #475569;
+      margin-bottom: 16px;
+      font-size: 10pt;
+    }
+
+    @page {
+      size: A4;
+      margin: 15mm;
+    }
+
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+
+      .resume {
+        max-width: none;
+        min-height: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      .print-button,
+      .draft {
+        display: none;
+      }
+    }
+
+    @media screen and (max-width: 600px) {
+      body {
+        padding: 8px;
+      }
+
+      .resume {
+        padding: 20px;
+        min-height: 0;
+      }
+
+      h1 {
+        font-size: 19pt;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="print-button"
+          onclick="window.print()">
+    Download CV / Save as PDF
+  </button>
+
+  <p class="draft">
+    Working draft — portfolio projects in development.
+  </p>
+
+  <main class="resume">
+
+    <header>
+      <h1>Ahmed Adnan Al Kasabreh</h1>
+
+      <p class="subtitle">
+        Software Engineering Student
+      </p>
+
+      <div class="contact">
+        Abu Dhabi, United Arab Emirates
+        <br>
+
+        <a href="mailto:ahmedkasabreh20@gmail.com">
+          ahmedkasabreh20@gmail.com
+        </a>
+
+        <br>
+
+        <a href="https://github.com/ahmed-kasabreh">
+          github.com/ahmed-kasabreh
+        </a>
+
+        |
+
+        <a href="https://ahmed-kasabreh.vercel.app">
+          ahmed-kasabreh.vercel.app
+        </a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Profile</h2>
+
+      <p>
+        Final-year Software Engineering student
+        at Al Ain University seeking a role in
+        software engineering. Academic project
+        experience in software verification,
+        with a growing focus on practical web
+        development, testing and deployment.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <h3>ProofTwin — University Capstone</h3>
+
+      <p class="muted">
+        Al Ain University | Fall 2026 | Team Project
+      </p>
+
+      <ul>
+        <li>
+          Participated in a university capstone
+          focused on change-aware behavioral
+          verification for web applications.
+        </li>
+
+        <li>
+          Project scope includes behavioral
+          modeling, change-impact analysis,
+          regression testing and reproducible
+          counterexamples.
+        </li>
+      </ul>
+
+      <h3>Personal Developer Portfolio</h3>
+
+      <p class="muted">
+        Next.js, TypeScript, Tailwind CSS,
+        GitHub and Vercel
+      </p>
+
+      <ul>
+        <li>
+          Configured and deployed a personal
+          software engineering website using
+          GitHub and Vercel.
+        </li>
+
+        <li>
+          Verified the initial production build,
+          including successful TypeScript
+          compilation and static page generation.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+
+      <p>
+        <strong>Version Control:</strong>
+        Git, GitHub (Developer Portfolio)
+      </p>
+
+      <p>
+        <strong>Deployment:</strong>
+        Vercel (Developer Portfolio)
+      </p>
+
+      <p>
+        <strong>Development Environment:</strong>
+        VS Code, Node.js, npm
+        (Developer Portfolio)
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+
+      <h3>Al Ain University</h3>
+
+      <p>Bachelor's studies in Software Engineering</p>
+
+      <p class="muted">
+        Final semester | United Arab Emirates
+      </p>
+    </section>
+
+  </main>
+
+</body>
+</html>
